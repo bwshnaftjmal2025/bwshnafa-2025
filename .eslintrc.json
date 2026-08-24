@@ -1,0 +1,23 @@
+{
+  "extends": [
+    "expo",
+    "prettier"
+  ],
+  "plugins": [
+    "prettier"
+  ],
+  "rules": {
+    "prettier/prettier": "error",
+    "react/react-in-jsx-scope": "off",
+    "no-unused-vars": [
+      "error",
+      {
+        "argsIgnorePattern": "^_"
+      }
+    ]
+  },
+  "env": {
+    "jest": true,
+    "react-native/react-native": true
+  }
+}
